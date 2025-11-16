@@ -133,11 +133,8 @@ Giao diện người dùng Streamlit bao gồm:
 
 ## Tác giả
 
-- Data Engineer: Xử lý dữ liệu, làm sạch, xử lý giá trị thiếu
-- ML Engineer: Huấn luyện mô hình, tối ưu và kiểm định hiệu năng
-- API Developer: Xây dựng REST API, giao diện Streamlit
-- DevOps Engineer: Xây dựng Docker, triển khai Docker Swarm
-- Analyst & Tester: Kiểm thử, đánh giá kết quả, diễn giải mô hình
+- Nguyễn Đôn Đức
+- Đỗ Nhật Phương
 
 ## Giấy phép
 
