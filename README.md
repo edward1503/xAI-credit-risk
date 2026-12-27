@@ -1,5 +1,9 @@
 # Credit Default Risk Prediction System
 
+**What drove a particular prediction?** This team project pairs credit default models with SHAP and LIME explanations. The Streamlit interface lets readers explore predictions, while FastAPI exposes the service for integration.
+
+The Vietnamese guide below covers the data, model choices, local setup and Docker Swarm deployment.
+
 Hệ thống dự đoán nguy cơ vỡ nợ tín dụng cá nhân sử dụng học máy và triển khai trên Docker Swarm.
 
 ## Tổng quan hệ thống
